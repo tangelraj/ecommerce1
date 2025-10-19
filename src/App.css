@@ -1,0 +1,56 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Fallback category color styles (used when Tailwind utilities aren't available)
+   Each category gets a badge and border fallback. These mirror the Tailwind choices
+   used in `src/App.jsx` so the UI still looks colored if Tailwind isn't processed. */
+.badge-bags { background-color: #FFFAEB; color: #92400E; }
+.border-bags { border-color: #FDE68A; }
+.badge-shoes { background-color: #ECFDF5; color: #065F46; }
+.border-shoes { border-color: #A7F3D0; }
+.badge-accessories { background-color: #F5F3FF; color: #6D28D9; }
+.border-accessories { border-color: #DDD6FE; }
+.badge-clothing { background-color: #F0F9FF; color: #0EA5E9; }
+.border-clothing { border-color: #BAE6FD; }
+.badge-default { background-color: #F3F4F6; color: #111827; }
+.border-default { border-color: #E5E7EB; }
